@@ -5,7 +5,7 @@
 ![](https://github.com/pawpepe/pcmdi.github.io/blob/master/Screen%20Shot%202016-07-21%20at%2011.37.24%20AM.png)
 
 ###  2. Go to your fork 
-##### ( when your create it, github takes you directly to it), but the shortcut (path) to it will be    listed will all your other repositories ( go to your profile and on the top left of your picture click on the repositories tab)
+##### ( when you create it, github takes you directly to it), but the shortcut (path) to it will be    listed with all your other repositories ( go to your profile and on the top left of your picture click on the repositories tab)
 
 ![](https://github.com/pawpepe/pcmdi.github.io/blob/master/Screen%20Shot%202016-07-21%20at%2011.42.23%20AM.png)
 
@@ -17,7 +17,7 @@
 ###  3. On your fork go to the file you want to edit: 
 
 #### * if the page you want to edit is :
-#### [http://pcmdi.github.io/about.html](http://pcmdi.github.io/about.html) the "about.md" file will be at main   page of your fork:
+#### [http://pcmdi.github.io/about.html](http://pcmdi.github.io/about.html) the "about.md" file will be at main page of your fork:
 
  ![](https://github.com/pawpepe/pcmdi.github.io/blob/master/Screen%20Shot%202016-07-21%20at%2012.03.03%20PM.png)
 
