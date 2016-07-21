@@ -5,18 +5,19 @@
 
 ###  2. Go to your fork ( when your create it, github takes you directly to it), but the shortcut (path) to it will be    listed will all your other repositories ( go to your profile and on the top left of your picture click on the repositories tab)
 
-      ![](https://github.com/pawpepe/pcmdi.github.io/blob/master/Screen%20Shot%202016-07-21%20at%2011.42.23%20AM.png)
+![](https://github.com/pawpepe/pcmdi.github.io/blob/master/Screen%20Shot%202016-07-21%20at%2011.42.23%20AM.png)
 
-      ###  where your fork would be:
-      ![](https://github.com/pawpepe/pcmdi.github.io/blob/master/Screen%20Shot%202016-07-21%20at%2012.01.32%20PM.png)
+
+###  where your fork would be:
+![](https://github.com/pawpepe/pcmdi.github.io/blob/master/Screen%20Shot%202016-07-21%20at%2012.01.32%20PM.png)
 
 
 ###  3. On your fork go to the file you want to edit: 
 
-###     * if the page you want to edit is :
-            "[http://pcmdi.github.io/about.html](http://pcmdi.github.io/about.html) the "about.md" file will be at main   page of your fork:
+### * if the page you want to edit is :
+ "[http://pcmdi.github.io/about.html](http://pcmdi.github.io/about.html) the "about.md" file will be at main   page of your fork:
 
-        ![](https://github.com/pawpepe/pcmdi.github.io/blob/master/Screen%20Shot%202016-07-21%20at%2012.03.03%20PM.png)
+ ![](https://github.com/pawpepe/pcmdi.github.io/blob/master/Screen%20Shot%202016-07-21%20at%2012.03.03%20PM.png)
 
 ### 4. Click on the file
 
@@ -26,19 +27,19 @@
 
 ### 6. Make the changes of the content you wish - The file is most likely to be ".HTML" format, but could also be ".md" 
 
-       ![](https://github.com/pawpepe/pcmdi.github.io/blob/master/Screen%20Shot%202016-07-21%20at%2012.08.40%20PM.png)
+![](https://github.com/pawpepe/pcmdi.github.io/blob/master/Screen%20Shot%202016-07-21%20at%2012.08.40%20PM.png)
 
 ### 7. Once you are done changing the content , go to the bottom of the page and press "commit changes" ( it is recommended to add some description on the boxes above the "commit" button, but is not mandatory) 
 
-      ![](https://github.com/pawpepe/pcmdi.github.io/blob/master/Screen%20Shot%202016-07-21%20at%2012.12.24%20PM.png)
+ ![](https://github.com/pawpepe/pcmdi.github.io/blob/master/Screen%20Shot%202016-07-21%20at%2012.12.24%20PM.png)
 
 ### 8. After committing on the top of the page ( where you edit the document) press "create pull request".  
 
-      ![](https://github.com/pawpepe/pcmdi.github.io/blob/master/Screen%20Shot%202016-07-21%20at%2012.12.47%20PM.png)
+![](https://github.com/pawpepe/pcmdi.github.io/blob/master/Screen%20Shot%202016-07-21%20at%2012.12.47%20PM.png)
 
 ### 9. As a "base fork"  chose the original project "PCMDI/pcmdi.github.io" and as a "head fork" chose your own, then click to create the "pull request button again" 
 
-       ![](https://github.com/pawpepe/pcmdi.github.io/blob/master/Screen%20Shot%202016-07-21%20at%2012.13.55%20PM.png)
+ ![](https://github.com/pawpepe/pcmdi.github.io/blob/master/Screen%20Shot%202016-07-21%20at%2012.13.55%20PM.png)
 
 ### 10. Someone that has rights to merge your changes with the original project will review your changes and it will be finally merged and the content will be updated on the website. 
 
