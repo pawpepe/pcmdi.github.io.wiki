@@ -1,0 +1,13 @@
+# Instructions to update content on the PCMDI
+1. Go to https://github.com/PCMDI/pcmdi.github.io and on the top right corner click on "Fork" ( that will give you a copy of the whole project where you can edit it without interfering with the original project)
+2. Go to your fork ( when your create it, github takes you directly to it), but the shortcut (path) to it will be listed will all your other repositories ( go to your profile and on the top left of your picture click on the repositories tab)
+3. On your fork go to the file you want to edit. 
+if the page you want to edit is : "[http://pcmdi.github.io/about.html](http://pcmdi.github.io/about.html) the "about.html" file will be at main page of your fork. 
+4. Click on the file
+5. On the right side a little bit above where the file content starts, click on the "pen" button to edit the file
+6. Make the changes of the content you wish - The file is most likely to be HTML formatting 
+7. Once you are done changing the content , go to the bottom of the page and press "commit changes" ( it is recommended to add some description on the boxes above the "commit" button, but is not mandatory) 
+8. After committing on the top of the page ( where you edit the document) press "create pull request".  
+6. Someone that has rights to merge your changes with the original project will review your changes and it will be finally merged and the content will be updated on the website. 
+
+
