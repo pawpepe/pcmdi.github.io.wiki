@@ -1,9 +1,11 @@
 # Instructions to update content on the PCMDI
-###  1. Go to https://github.com/PCMDI/pcmdi.github.io and on the top right corner click on "Fork" ( that will give youa    copy of the whole project where you can edit it without interfering with the original project)
+###  1. Go to https://github.com/PCMDI/pcmdi.github.io and on the top right corner click on "Fork" 
+##### (that will give you a copy of the whole project where you can edit it without interfering with the original project)
 
 ![](https://github.com/pawpepe/pcmdi.github.io/blob/master/Screen%20Shot%202016-07-21%20at%2011.37.24%20AM.png)
 
-###  2. Go to your fork ( when your create it, github takes you directly to it), but the shortcut (path) to it will be    listed will all your other repositories ( go to your profile and on the top left of your picture click on the repositories tab)
+###  2. Go to your fork 
+##### ( when your create it, github takes you directly to it), but the shortcut (path) to it will be    listed will all your other repositories ( go to your profile and on the top left of your picture click on the repositories tab)
 
 ![](https://github.com/pawpepe/pcmdi.github.io/blob/master/Screen%20Shot%202016-07-21%20at%2011.42.23%20AM.png)
 
@@ -14,8 +16,8 @@
 
 ###  3. On your fork go to the file you want to edit: 
 
-### * if the page you want to edit is :
- "[http://pcmdi.github.io/about.html](http://pcmdi.github.io/about.html) the "about.md" file will be at main   page of your fork:
+#### * if the page you want to edit is :
+#### [http://pcmdi.github.io/about.html](http://pcmdi.github.io/about.html) the "about.md" file will be at main   page of your fork:
 
  ![](https://github.com/pawpepe/pcmdi.github.io/blob/master/Screen%20Shot%202016-07-21%20at%2012.03.03%20PM.png)
 
@@ -23,13 +25,14 @@
 
 ### 5. On the right side a little bit above where the file content starts, click on the "pen" button to edit the file:
 
-
+![](https://github.com/pawpepe/pcmdi.github.io/blob/master/Screen%20Shot%202016-07-21%20at%2012.07.55%20PM.png)
 
 ### 6. Make the changes of the content you wish - The file is most likely to be ".HTML" format, but could also be ".md" 
 
 ![](https://github.com/pawpepe/pcmdi.github.io/blob/master/Screen%20Shot%202016-07-21%20at%2012.08.40%20PM.png)
 
-### 7. Once you are done changing the content , go to the bottom of the page and press "commit changes" ( it is recommended to add some description on the boxes above the "commit" button, but is not mandatory) 
+### 7. Once you are done changing the content , go to the bottom of the page and press "commit changes" 
+##### ( it is recommended to add some description on the boxes above the "commit" button, but is not mandatory) 
 
  ![](https://github.com/pawpepe/pcmdi.github.io/blob/master/Screen%20Shot%202016-07-21%20at%2012.12.24%20PM.png)
 
