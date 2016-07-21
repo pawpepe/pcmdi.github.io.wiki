@@ -1,4 +1,4 @@
-# Instructions to update content on the PCMDI
+# Instructions to update content on the PCMDI Website
 ###  1. Go to https://github.com/PCMDI/pcmdi.github.io and on the top right corner click on "Fork" 
 ##### (that will give you a copy of the whole project where you can edit it without interfering with the original project)
 
