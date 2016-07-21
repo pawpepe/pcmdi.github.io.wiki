@@ -1,6 +1,7 @@
 # Instructions to update content on the PCMDI
 1. Go to https://github.com/PCMDI/pcmdi.github.io and on the top right corner click on "Fork" ( that will give you a copy of the whole project where you can edit it without interfering with the original project)
 2. Go to your fork ( when your create it, github takes you directly to it), but the shortcut (path) to it will be listed will all your other repositories ( go to your profile and on the top left of your picture click on the repositories tab)
+![](https://github.com/pawpepe/pcmdi.github.io/blob/master/Screen%20Shot%202016-07-21%20at%2011.37.24%20AM.png)
 3. On your fork go to the file you want to edit. 
 if the page you want to edit is : "[http://pcmdi.github.io/about.html](http://pcmdi.github.io/about.html) the "about.html" file will be at main page of your fork. 
 4. Click on the file
